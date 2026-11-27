@@ -1,4 +1,14 @@
-## Hi there 👋
+> [!WARNING]
+> This user has been suspected to exist, interact with caution...
+
+Oh, Hi! Welcome to my GitHub Profile!<br/>I'm LuAnNeMa12 (LuAn for short)<br/>
+I like **Baldi**, Minecraft, **Ferrets**, ***Takis***<br/>
+I know Luau(Intermediate), C#(Intermediate).<br/>
+I compose music, best with MIDI style but I can also do Non-MIDI Style. (FL Studio)<br/>
+I make videos<br/>
+I develop games (Unity, although I'm considering Godot for 2D Games..)</br>
+[he/him]
+
 
 <!--
 **LuAnNeMa12/LuAnNeMa12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
